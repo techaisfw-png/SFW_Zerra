@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Base colors */
+    --background: 220 25% 98%;
+    --foreground: 230 35% 15%;
+
+    /* Card styles */
+    --card: 0 0% 100%;
+    --card-foreground: 230 35% 15%;
+
+    /* Popover styles */
+    --popover: 0 0% 100%;
+    --popover-foreground: 230 35% 15%;
+
+    /* Primary - Deep Indigo */
+    --primary: 237 65% 22%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 237 65% 35%;
+    --primary-glow: 237 80% 65%;
+
+    /* Secondary - Lighter gray */
+    --secondary: 220 15% 96%;
+    --secondary-foreground: 230 35% 15%;
+
+    /* Muted */
+    --muted: 220 15% 96%;
+    --muted-foreground: 230 25% 45%;
+
+    /* Accent - Vibrant Cyan */
+    --accent: 190 90% 50%;
+    --accent-foreground: 0 0% 100%;
+    --accent-glow: 190 90% 65%;
+
+    /* Destructive */
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders and inputs */
+    --border: 220 15% 90%;
+    --input: 220 15% 92%;
+    --ring: 237 65% 22%;
+
+    /* Radius */
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Base colors */
+    --background: 230 35% 8%;
+    --foreground: 220 25% 98%;
+
+    /* Card styles */
+    --card: 230 30% 12%;
+    --card-foreground: 220 25% 98%;
+
+    /* Popover styles */
+    --popover: 230 30% 12%;
+    --popover-foreground: 220 25% 98%;
+
+    /* Primary - Lighter Indigo for dark mode */
+    --primary: 237 70% 65%;
+    --primary-foreground: 230 35% 8%;
+    --primary-light: 237 65% 75%;
+    --primary-glow: 237 80% 80%;
+
+    /* Secondary */
+    --secondary: 230 25% 18%;
+    --secondary-foreground: 220 25% 98%;
+
+    /* Muted */
+    --muted: 230 25% 18%;
+    --muted-foreground: 220 20% 65%;
+
+    /* Accent - Vibrant Cyan */
+    --accent: 190 90% 55%;
+    --accent-foreground: 230 35% 8%;
+    --accent-glow: 190 90% 70%;
+
+    /* Destructive */
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders and inputs */
+    --border: 230 25% 18%;
+    --input: 230 25% 18%;
+    --ring: 237 70% 65%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
